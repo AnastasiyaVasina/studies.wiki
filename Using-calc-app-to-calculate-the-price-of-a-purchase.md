@@ -1,5 +1,6 @@
 # Introduction
 On your smartphone, you have a calc app that can serve as an ordinary calculator.
+
 You can use it to perform arithmetic operations, including addition.
 
 # Procedure
